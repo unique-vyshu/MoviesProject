@@ -1,0 +1,96 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "RRR",
+      "releaseYear": 2022,
+      "posterPath": "https://upload.wikimedia.org/wikipedia/en/d/d7/RRR_Poster.jpg"
+    },
+    {
+      "id": "2",
+      "title": "KGF Chapter 2",
+      "releaseYear": 2022,
+      "posterPath": "https://upload.wikimedia.org/wikipedia/en/d/d0/K.G.F_Chapter_2.jpg"
+    },
+    {
+      "id": "3",
+      "title": "Baahubali 2: The Conclusion",
+      "releaseYear": 2017,
+      "posterPath": "https://upload.wikimedia.org/wikipedia/en/f/f9/Baahubali_the_Conclusion.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Pushpa: The Rise",
+      "releaseYear": 2021,
+      "posterPath": "https://upload.wikimedia.org/wikipedia/en/4/47/Pushpa_-_The_Rise_%282021_film%29.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Dangal",
+      "releaseYear": 2016,
+      "posterPath": "https://upload.wikimedia.org/wikipedia/en/9/99/Dangal_Poster.jpg"
+    },
+    {
+      "id": "6",
+      "title": "PK",
+      "releaseYear": 2014,
+      "posterPath": "https://upload.wikimedia.org/wikipedia/en/c/c3/PK_poster.jpg"
+    },
+    {
+      "id": "7",
+      "title": "3 Idiots",
+      "releaseYear": 2009,
+      "posterPath": "https://upload.wikimedia.org/wikipedia/en/d/df/3_idiots_poster.jpg"
+    },
+    {
+      "id": "8",
+      "title": "Chennai Express",
+      "releaseYear": 2013,
+      "posterPath": "https://upload.wikimedia.org/wikipedia/en/1/1b/Chennai_Express_poster.jpg"
+    },
+    {
+      "id": "9",
+      "title": "Gully Boy",
+      "releaseYear": 2019,
+      "posterPath": "https://upload.wikimedia.org/wikipedia/en/9/9a/Gully_Boy_poster.jpg"
+    },
+    {
+      "id": "10",
+      "title": "Drishyam 2",
+      "releaseYear": 2022,
+      "posterPath": "https://upload.wikimedia.org/wikipedia/en/f/f7/Drishyam_2_film_poster.jpg"
+    }
+  ],
+  "favMovies": [
+    {
+      "id": "1",
+      "title": "RRR",
+      "releaseYear": 2022,
+      "posterPath": "https://upload.wikimedia.org/wikipedia/en/d/d7/RRR_Poster.jpg"
+    },
+    {
+      "id": "3",
+      "title": "Baahubali 2: The Conclusion",
+      "releaseYear": 2017,
+      "posterPath": "https://upload.wikimedia.org/wikipedia/en/f/f9/Baahubali_the_Conclusion.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Pushpa: The Rise",
+      "releaseYear": 2021,
+      "posterPath": "https://upload.wikimedia.org/wikipedia/en/4/47/Pushpa_-_The_Rise_%282021_film%29.jpg"
+    },
+    {
+      "id": "6",
+      "title": "PK",
+      "releaseYear": 2014,
+      "posterPath": "https://upload.wikimedia.org/wikipedia/en/c/c3/PK_poster.jpg"
+    },
+    {
+      "id": "7",
+      "title": "3 Idiots",
+      "releaseYear": 2009,
+      "posterPath": "https://upload.wikimedia.org/wikipedia/en/d/df/3_idiots_poster.jpg"
+    }
+  ]
+}
